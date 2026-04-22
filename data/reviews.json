@@ -1,0 +1,42 @@
+[
+  {
+    "id": "rv_seed_01",
+    "name": "Lakshmi & Ravi Subramanian",
+    "rating": 5,
+    "eventType": "Wedding Ceremony",
+    "eventDate": "2025-03-18",
+    "body": "We hosted our daughter's wedding here and every guest was full of praise. The hall was spotless, the coordinators attentive, and the mandap absolutely stunning.",
+    "status": "approved",
+    "createdAt": "2025-03-22T10:00:00.000Z"
+  },
+  {
+    "id": "rv_seed_02",
+    "name": "The Venkatesan Family",
+    "rating": 5,
+    "eventType": "Reception",
+    "eventDate": "2025-02-11",
+    "body": "From the bridal room to the dining hall, every detail was thoughtfully arranged. Two days flew by without a single worry. Highly recommended for traditional weddings.",
+    "status": "approved",
+    "createdAt": "2025-02-14T18:00:00.000Z"
+  },
+  {
+    "id": "rv_seed_03",
+    "name": "Priya & Arjun",
+    "rating": 5,
+    "eventType": "Reception",
+    "eventDate": "2025-01-20",
+    "body": "Booking was easy, the price was fair, and the team felt like family. Our reception was the event of the year — thank you, Sri Mahalakshmi!",
+    "status": "approved",
+    "createdAt": "2025-01-24T09:15:00.000Z"
+  },
+  {
+    "id": "rv_seed_04",
+    "name": "Ananya Iyer",
+    "rating": 4,
+    "eventType": "Engagement",
+    "eventDate": "2024-12-08",
+    "body": "Beautiful venue with classic South Indian charm. Parking could be better organized on peak days, but staff made up for it with excellent service.",
+    "status": "approved",
+    "createdAt": "2024-12-10T14:30:00.000Z"
+  }
+]
